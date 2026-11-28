@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+
+desempenho.csv
+benchmark_cpu.txt
+benchmark_danca.txt
+testes.txt
+Relatorio_preliminar.pdf

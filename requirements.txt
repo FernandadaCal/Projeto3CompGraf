@@ -1,0 +1,5 @@
+wgpu
+rendercanvas
+numpy
+glfw
+Pillow
