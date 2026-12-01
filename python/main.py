@@ -1,7 +1,6 @@
 from pathlib import Path
 from time import perf_counter
 import csv
-import os
 import wgpu
 from rendercanvas.glfw import RenderCanvas, loop
 import graphics_math as gm
@@ -20,8 +19,6 @@ from piscina import Piscina
 from danca import Danca
 from renderer_msaa import RendererMSAA
 
-
-os.environ["WGPU_BACKEND_TYPE"] = "D3D12"
 
 
 class App:

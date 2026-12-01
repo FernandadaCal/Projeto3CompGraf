@@ -14,14 +14,36 @@ Python 3.11+ e computador com suporte a WebGPU via wgpu-native. No terminal, na 
 python -m venv .venv
 ```
 
-Windows: `.venv\Scripts\activate` (PowerShell: `.\.venv\Scripts\Activate.ps1`). Linux/macOS: `source .venv/bin/activate`.
+Ativação do ambiente virtual:
+
+- Windows (PowerShell): `.\.venv\Scripts\Activate.ps1`
+- Linux/macOS: `source .venv/bin/activate`
+
+Instalação das dependências:
 
 ```sh
 python -m pip install -r requirements.txt
+```
+
+Execução:
+
+```sh
 python python/main.py
 ```
 
-Não é necessário instalar nenhum motor gráfico. O código utiliza as classes Python, os shaders e as malhas do ZIP fornecido pelo professor. O programa pode ser iniciado de qualquer diretório se for informado o caminho de `main.py`.
+Caso necessário, utilize `python3` no lugar de `python`.
+
+### Execução alternativa no Windows
+
+Caso ocorra um problema na inicialização gráfica no Windows, execute:
+
+```powershell
+.\executar_windows.bat
+```
+
+Esse arquivo seleciona o backend Direct3D 12 antes de iniciar a aplicação, mantendo o uso da API WebGPU.
+
+Não é necessário instalar nenhum motor gráfico. O código utiliza as classes Python, os shaders e as malhas disponibilizados pelo professor.
 
 ## Controles
 
